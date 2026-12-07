@@ -1,0 +1,316 @@
+{
+  "profile": {
+    "name": "Souvick Sarkar",
+    "shortName": "Souvick",
+    "initials": "SS",
+    "bio": "Full stack Engineer",
+    "roles": [
+      "Full stack Engineer",
+      "Backend Developer",
+      "Cloud Engineer"
+    ],
+    "availableText": "Available",
+    "image": "/assets/images/profile.jpg",
+    "email": "souvicksarkarcbsa@gmail.com",
+    "emailLink": "mailto:souvicksarkarcbsa@gmail.com",
+    "phone": "+91 8210685061",
+    "github": "https://github.com/SouvickSarkar20",
+    "linkedin": "https://www.linkedin.com/in/souvick-sarkar-6281a92bb/",
+    "resumePath": "/assets/resume/Souvick_Sarkar_Resume.pdf",
+    "resumeFileName": "Souvick_Sarkar_Resume.pdf",
+    "about": [
+      "Hey! I'm Souvick Sarkar, a Full-Stack & Backend Developer, Focused on building scalable distributed backends, AI agents, and security-first web applications.",
+      "I've built and shipped production systems end-to-end—from a live paid job-search SaaS serving 300+ users and distributed AWS SQS pipelines to LLM-driven chatbots, DPDP-aligned IP audit-log threat monitoring, and Avalanche-backed credential verification.",
+      "Beyond engineering products, I've solved 300+ problems on LeetCode and 200+ on GeeksforGeeks, and reached the Grand Finals of Smart India Hackathon 2024."
+    ]
+  },
+  "socialLinks": [
+    {
+      "id": 1,
+      "name": "GitHub",
+      "link": "https://github.com/SouvickSarkar20",
+      "iconKey": "github"
+    },
+    {
+      "id": 2,
+      "name": "LinkedIn",
+      "link": "https://www.linkedin.com/in/souvick-sarkar-6281a92bb/",
+      "iconKey": "linkedin"
+    },
+    {
+      "id": 3,
+      "name": "Email",
+      "link": "mailto:souvicksarkarcbsa@gmail.com",
+      "iconKey": "email"
+    }
+  ],
+  "codingProfiles": [
+    {
+      "id": 1,
+      "name": "LeetCode",
+      "stats": "200+ Solved",
+      "url": "https://leetcode.com/u/souvicksarkarcbsa/",
+      "iconKey": "leetcode"
+    },
+    {
+      "id": 2,
+      "name": "GeeksforGeeks",
+      "stats": "200+ Solved",
+      "url": "https://www.geeksforgeeks.org/profile/souvicksaer0g",
+      "iconKey": "gfg"
+    }
+  ],
+  "experiences": [
+    {
+      "id": 1,
+      "company": "Gyanshu Technologies",
+      "initials": "GY",
+      "logoBase": "gyanshu",
+      "role": "Full Stack Intern",
+      "period": "Dec, 2026 – Present",
+      "current": true,
+      "highlights": [
+        "Working on eNMS and an IP audit-log-based threat protection system, contributing to network visibility, security monitoring, and threat detection.",
+        "Developing application components and backend functionality for IP audit-log analysis and security event monitoring.",
+        "Helping organizations protect sensitive data and strengthen security practices in alignment with India's Digital Personal Data Protection (DPDP) Act."
+      ]
+    },
+    {
+      "id": 2,
+      "company": "Marmeto",
+      "initials": "MA",
+      "logoBase": "marmeto",
+      "role": "Backend Developer Intern",
+      "period": "Sep, 2025 – Feb, 2026",
+      "current": false,
+      "highlights": [
+        "Built modular backend components for dynamic customization of themes, products, and checkout workflows.",
+        "Developed APIs and reusable workflows reducing rework by 35% and accelerating feature delivery by 25%."
+      ]
+    },
+    {
+      "id": 3,
+      "company": "GramTarang Technologies",
+      "initials": "GT",
+      "logoBase": "gramtarang",
+      "role": "Blockchain Developer",
+      "period": "Mar, 2025 – Aug, 2025",
+      "current": false,
+      "highlights": [
+        "Designed and implemented Bonafide, a blockchain-based credential platform for tamper-proof verification of 1,500+ student certificates.",
+        "Powered Convocation 2025 at Centurion University, Andhra Pradesh with Avalanche-funded decentralized credential verification."
+      ]
+    }
+  ],
+  "stack": [
+    { "id": "python", "name": "Python" },
+    { "id": "go", "name": "Go" },
+    { "id": "typescript", "name": "TypeScript" },
+    { "id": "javascript", "name": "JavaScript" },
+    { "id": "cpp", "name": "C++" },
+    { "id": "bash", "name": "Bash" },
+    { "id": "nodejs", "name": "Node.js" },
+    { "id": "nextjs", "name": "Next.js" },
+    { "id": "fastapi", "name": "FastAPI" },
+    { "id": "blockchain", "name": "Blockchain" },
+    { "id": "postgresql", "name": "PostgreSQL" },
+    { "id": "mongodb", "name": "MongoDB" },
+    { "id": "mysql", "name": "MySQL" },
+    { "id": "aws", "name": "AWS" },
+    { "id": "gcp", "name": "Google Cloud" },
+    { "id": "docker", "name": "Docker" },
+    { "id": "nginx", "name": "Nginx" },
+    { "id": "security", "name": "Security / Auth" },
+    { "id": "sentry", "name": "Sentry" },
+    { "id": "grafana", "name": "Grafana" },
+    { "id": "git", "name": "Git" },
+    { "id": "github", "name": "GitHub" },
+    { "id": "postman", "name": "Postman" },
+    { "id": "jira", "name": "Jira" },
+    { "id": "bitbucket", "name": "Bitbucket" }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "img": "/assets/images/projects/applyops.png",
+      "title": "ApplyOps",
+      "subtitle": "Full-Stack Job Search SaaS",
+      "roleMeta": "Builder · Personal Project",
+      "year": "2026",
+      "status": true,
+      "statusLabel": "Live",
+      "content": "Job search and recruiter outreach platform. Matches resumes to openings, finds verified recruiter emails, and drafts personalized outreach.",
+      "metrics": [
+        { "value": "300+", "label": "Job Seekers" },
+        { "value": "SQS", "label": "Queueing" },
+        { "value": "EventBridge", "label": "Scheduling" }
+      ],
+      "highlights": [
+        "Designed a distributed pipeline (Flask and Go services over AWS SQS) that parses resumes, aggregates matched roles across 12 job boards, and identifies hiring contacts with HMAC-signed inter-service authentication.",
+        "Developed a multi-stage email verification engine (MX/DNS validation, Redis domain caching, pattern learning) that cut third-party verification API costs by ~70% and protects users' Gmail sender reputation from bounces."
+      ],
+      "url": "https://applyops.in",
+      "skill": [
+        "Python",
+        "Flask",
+        "Go",
+        "PostgreSQL",
+        "Redis",
+        "AWS SQS/EC2",
+        "Docker",
+        "Chrome Extension"
+      ]
+    },
+    {
+      "id": 2,
+      "img": "/assets/images/projects/ingres.png",
+      "title": "INGRES Agent",
+      "subtitle": "AI-Driven Data Chatbot",
+      "roleMeta": "Builder · Personal Project",
+      "year": "2025",
+      "status": true,
+      "statusLabel": "Live",
+      "content": "Agentic chatbot using LLM function calling to fetch and analyze groundwater data from INGRES API calls, parsing only the fields each query needs.",
+      "metrics": [
+        { "value": "30%", "label": "Latency Reduction" },
+        { "value": "Redis", "label": "Two-Level Cache" },
+        { "value": "FastAPI", "label": "LLM Tool Calling" }
+      ],
+      "highlights": [
+        "Added a two-level cache (in-memory + Redis) and JWT middleware, cutting API response latency by 30%.",
+        "Containerized and deployed on a DigitalOcean Droplet with GitHub Actions CI/CD and Nginx as a reverse proxy."
+      ],
+      "url": "https://ingres-agent.space",
+      "skill": [
+        "Python",
+        "FastAPI",
+        "Redis",
+        "OpenAI/Groq",
+        "DigitalOcean",
+        "Docker",
+        "Nginx"
+      ]
+    },
+    {
+      "id": 3,
+      "img": "/assets/images/projects/swaraksha.png",
+      "title": "Swaraksha",
+      "subtitle": "Authentication API",
+      "roleMeta": "Author · Open Source",
+      "year": "2025",
+      "status": true,
+      "statusLabel": "Open Source",
+      "content": "JWT authentication API with refresh-token family rotation, reuse detection via Redis, TOTP MFA, role-based access control, and tiered rate limiting.",
+      "metrics": [
+        { "value": "Fastify", "label": "TypeScript API" },
+        { "value": "Redis", "label": "Token Rotation" },
+        { "value": "Drizzle", "label": "PostgreSQL ORM" }
+      ],
+      "highlights": [
+        "Implemented TOTP-based MFA, role-based access control (user/moderator/admin), account lockout (5 attempts / 15 min), and tiered rate limiting (auth: 5 req/15 min, API: 100 req/min).",
+        "Enforced request validation with Zod, generated OpenAPI/Swagger docs, and wrote Vitest unit tests for core auth logic."
+      ],
+      "github": "https://github.com/SouvickSarkar20/Swaraksha.git",
+      "skill": [
+        "TypeScript",
+        "Fastify",
+        "PostgreSQL",
+        "Drizzle",
+        "Redis",
+        "Docker",
+        "DigitalOcean"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "id": 1,
+      "institution": "Centurion University of Technology and Management",
+      "degree": "Bachelor of Computer Application",
+      "score": "CGPA: 9.2/10",
+      "location": "Bhubaneswar, Odisha",
+      "period": "April 2026"
+    },
+    {
+      "id": 2,
+      "institution": "SJ DAV Public School",
+      "degree": "ISC (12th) – 89.4% | ICSE (10th) – 94.6%",
+      "score": "ISC & ICSE",
+      "location": "Chaibasa, Jharkhand",
+      "period": "March 2021"
+    }
+  ],
+  "achievements": [
+    {
+      "id": 1,
+      "title": "Smart India Hackathon (SIH) 2024",
+      "subtitle": "Grand Finalist",
+      "year": "2024",
+      "description": "Worked on an employee attendance management system focused on streamlining attendance tracking and workforce management."
+    },
+    {
+      "id": 2,
+      "title": "Agoric Fast Hack Odisha 2025",
+      "subtitle": "Blockchain Healthcare System",
+      "year": "2025",
+      "description": "Developed a decentralized medical record management system leveraging blockchain technology for secure and verifiable medical records."
+    },
+    {
+      "id": 3,
+      "title": "CodeFort AITHON 2025",
+      "subtitle": "Runner-up",
+      "year": "2025",
+      "description": "Developed a hashable document verification platform to verify document integrity and detect unauthorized modifications using cryptographic hashing."
+    }
+  ],
+  "resumeSection": {
+    "description": "View my resume directly in the browser or download a copy in PDF format.",
+    "summary": [
+      {
+        "label": "Experience",
+        "value": "Gyanshu Technologies · Marmeto · GramTarang"
+      },
+      {
+        "label": "Projects",
+        "value": "ApplyOps · INGRES Agent · Swaraksha"
+      },
+      {
+        "label": "Education",
+        "value": "BCA, Centurion University · CGPA 9.2/10"
+      }
+    ]
+  },
+  "connectSection": {
+    "eyebrow": "Get in touch",
+    "headlineLines": [
+      "Backend systems, cloud",
+      "infrastructure, AI integrations"
+    ],
+    "subtext": "Happy to talk about engineering roles, open source, or something you're building.",
+    "formNote": "Goes straight to my inbox. I reply by email.",
+    "directLabel": "Or reach me directly",
+    "linkedinUrl": "https://www.linkedin.com/in/souvick-sarkar-6281a92bb/",
+    "description": "I'm open to backend, full-stack roles, and interesting engineering collaborations. Feel free to reach out directly via email."
+  },
+  "navLinks": [
+    { "id": 1, "name": "Top", "link": "#top", "iconKey": "home" },
+    { "id": 2, "name": "Experience", "link": "#experience", "iconKey": "briefcase" },
+    { "id": 3, "name": "Projects", "link": "#projects", "iconKey": "project" },
+    { "id": 4, "name": "Resume", "link": "#resume", "iconKey": "pdf" },
+    { "id": 5, "name": "Connect", "link": "#connect", "iconKey": "mail" },
+    {
+      "id": 6,
+      "name": "GitHub",
+      "link": "https://github.com/SouvickSarkar20",
+      "iconKey": "github",
+      "external": true
+    },
+    {
+      "id": 7,
+      "name": "LinkedIn",
+      "link": "https://www.linkedin.com/in/souvick-sarkar-6281a92bb/",
+      "iconKey": "linkedin",
+      "external": true
+    }
+  ]
+}
